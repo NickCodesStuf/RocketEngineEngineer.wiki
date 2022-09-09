@@ -15,6 +15,8 @@ Combustion enthalpy
 Calc 1. Balance the equation
 Calc 2. Calculate combustion enthalpy
 ## Phase 2 
+
+***
 ### Given
 Gas species
 Temperature in k
@@ -24,12 +26,12 @@ Energy released by reaction
 ### Unknown
 Final Gas temperature
 ### Process overview
-***
-
 This process can be split further into 3 calculations. The first two calculations aim to set up the third and final calculation by locating the “
 ### Calc.1 Equalize the temperature
+***
+
 Purpose
-The resulting species may not be at the same temperature. For instance the excess reactant may be at a different temperature than the products of the reaction
+> The resulting species may not be at the same temperature. For instance the excess reactant may be at a different temperature than the products of the reaction
 
 Process
 Identify largest minimum temperature (Equilibrium temperature)
@@ -39,6 +41,8 @@ Starting with the smallest partition compare the temperature to equilibrium
 If temperature is greater than equilibrium integrate the entire partition otherwise integrate to equilibrium
 Update the temperature and energy accordingly, if temperature has not reached equilibrium start over on the next partition
 ### Calc. 2 Iterate to final temperature range
+
+***
 Purpose
 We are unsure in which partition the final temperature is in, so we will iterate through the partitions in the pie wise function of specific heat for the lowest partition. 
 
@@ -48,6 +52,8 @@ Build a sub partition between the current temperature and the smallest maximum v
 Integrate all functions across this sub partition
 If the energy consumption is greater than remaining energy move to Calc 3, else update the energy, load the next partition from the largest value, and set temperature to previous largest value
 ### Calc. 3 Calculate final temperature
+
+***
 Purpose
 Here we finally complete the calculation. Now that we have the final temperature range and excess energy we equate the definite integral with the former with the later. 
 
