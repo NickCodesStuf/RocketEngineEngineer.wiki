@@ -35,11 +35,11 @@ Purpose
 
 Process
 Identify largest minimum temperature (Equilibrium temperature)
-Collect all temperatures and sort for the largest one
+* Collect all temperatures and sort for the largest one
 Looping through every species removes the energy required to heat up to an equal temperature.
-Starting with the smallest partition compare the temperature to equilibrium
-If temperature is greater than equilibrium integrate the entire partition otherwise integrate to equilibrium
-Update the temperature and energy accordingly, if temperature has not reached equilibrium start over on the next partition
+* Starting with the smallest partition compare the temperature to equilibrium
+* If temperature is greater than equilibrium integrate the entire partition otherwise integrate to equilibrium
+* Update the temperature and energy accordingly, if temperature has not reached equilibrium start over on the next partition
 ### Calc. 2 Iterate to final temperature range
 
 ***
@@ -48,9 +48,9 @@ We are unsure in which partition the final temperature is in, so we will iterate
 
 Process
 Loop through until no more subpartitions exist, the lower bound begins at equilibrium 
-Build a sub partition between the current temperature and the smallest maximum value
-Integrate all functions across this sub partition
-If the energy consumption is greater than remaining energy move to Calc 3, else update the energy, load the next partition from the largest value, and set temperature to previous largest value
+* Build a sub partition between the current temperature and the smallest maximum value
+* Integrate all functions across this sub partition
+* If the energy consumption is greater than remaining energy move to Calc 3, else update the energy, load the next partition from the largest value, and set temperature to previous largest value
 ### Calc. 3 Calculate final temperature
 
 ***
