@@ -24,6 +24,8 @@ Energy released by reaction
 ### Unknown
 Final Gas temperature
 ### Process overview
+***
+
 This process can be split further into 3 calculations. The first two calculations aim to set up the third and final calculation by locating the “
 ### Calc.1 Equalize the temperature
 Purpose
